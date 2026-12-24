@@ -6,6 +6,7 @@ Repositório criado para documentar meus estudos práticos de algoritmos, estrut
 
 ```text
 algoritmos-e-estruturas-de-dados/
+├── .gitignore
 ├── README.md
 ├── entendendo-algoritmos/
 │   ├── 01-busca-binaria.py
