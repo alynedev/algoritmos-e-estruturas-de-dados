@@ -1,6 +1,6 @@
 # Importante para evitar colisões:
 # Fator de carga baixo (a partir de 0.7 fazer redimensionamento) 
-# Boa função hash (como a funçâo SHA)
+# Boa função hash (como a função SHA)
 def hash_function(array, key, value):
     index = (len(key) - 1) % len(array)
     if array[index] is not None:

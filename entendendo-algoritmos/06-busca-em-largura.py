@@ -12,7 +12,7 @@ def bfs(start):
         person = research_queue.popleft()
         if not person in verified:
             if last_letter(person):
-                print(f"{person} é a pessoa mais próxima de {start} com um nome que começa com {letter}!")
+                print(f"{person} é a pessoa mais próxima de {start} com um nome que termina com {letter}!")
                 return True
             else:
                 research_queue += graph[person]
