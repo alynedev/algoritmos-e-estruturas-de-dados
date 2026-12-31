@@ -11,7 +11,7 @@ int main() {
     cout << fixed << setprecision(20) << x << "\n";
 
     if (abs(x - 1.0) < 1e-9) {
-        cout << "x é praticamente igual a 1." << "\n";
+        cout << "x é praticamente igual a 1" << "\n";
     }
 
     return 0;
